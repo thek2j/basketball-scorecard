@@ -1,0 +1,47 @@
+@font-face {
+  font-family: cursed-timer;
+  src: url(CursedTimerUlil-Aznm.ttf);
+}
+
+body {
+  margin: 0;
+  font-family: cursed-timer, sans-serif;
+  text-align: center;
+}
+
+#main {
+  max-width: 564px;
+  display: flex;
+  margin: 50px auto;
+  background-color: #1b244a;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.team-title {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 40px;
+  color: #eeeeee;
+  font-weight: 700;
+  margin: 70px 0 21px 0;
+}
+
+.score {
+  font-size: 90px;
+  margin: 0 0 26px 0;
+  padding: 20px 40px 10px 40px;
+  color: #f94f6d;
+  background-color: #080001;
+  border-radius: 5px;
+}
+
+.btn {
+  background-color: #1b244a;
+  color: #9aabd8;
+  padding: 10px 7px 9px 7px;
+  margin-bottom: 70px;
+  font-size: 18px;
+  font-family: inherit;
+  border: 2px solid #9aabd8;
+  border-radius: 5px;
+}
